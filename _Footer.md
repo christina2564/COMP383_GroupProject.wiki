@@ -21,7 +21,12 @@ Currently, Dr. Wheeler's lab uses a clunky script to harmonize data in a way tha
 
 
 ## Goals
-###
+### 
+* Identify GWAS harmonization too that is easy to install and use
+* Evaluate and compare tools objectively to determine the tool most compatible with S-PrediXcan
+* Assess each tools ability to handle diverse GWAS summary statistic formats
+* Develop a pipeline that allows users to input GWAS summary statistics from multiple databases and automatically produce harmonized (outputs for PrediXcan
+
 
 
 ## Proposed Solution
@@ -31,13 +36,12 @@ Currently, Dr. Wheeler's lab uses a clunky script to harmonize data in a way tha
 > * MungeSumstats
 > * GWASlab
 > * GWASInspector
-> * MetaXcan
 3. Run the harmonized output produced by each tool through S-PrediXcan to determine whether the harmonized summary statistics function correctly.
 4. Compare the performance of each harmonization tool using objective criteria such as:
 > * Ease of installation
 > * Runtime efficiency
 > * Storage requirements
-> *  Successful execution with PrediXcan
+> * Successful execution with PrediXcan
 5. Based on these comparisons, select the harmonization tool that performs the best overall.
 6. Obtain GWAS summary statistics in a variety of formats from external databases (e.g., GWAS Catalog, Pan-UK Biobank, and published datasets).
 7. Run these external summary statistics through the selected harmonization tool to evaluate how well the tool handles diverse inputs formats.
@@ -50,4 +54,19 @@ Currently, Dr. Wheeler's lab uses a clunky script to harmonize data in a way tha
 ### Workflow
 
 
-<img width="734" height="414" alt="image" src="https://github.com/user-attachments/assets/76bbdf2c-4ad0-4954-a79c-5e6a24d80acd" />
+<img width="732" height="415" alt="image" src="https://github.com/user-attachments/assets/177a5787-54f5-4eab-875a-e9c205b8a14e" />
+
+
+# Milestones
+
+
+
+***
+
+
+| Week | Date | Notable Deadlines |Nikko | Christina | Mohammad|
+| --- | --- | --- | --- | --- | --- |
+| 1 | Friday Mar. 13 | | Write 3rd paragraph for overview in design doc | Write 2nd paragraph for overview in design doc | Write 1st paragraph for overview in design doc|
+| 2 | Wednesday 3/18 | Design Doc due @ 2:30 pm Initial Presentation | Finish Presentation Work on dataset portion of design doc | Finish Presentation/ putting design doc onto Repo Make flowchart | Finish Presentation Work on workflow portion of design doc |
+|2 | Friday 3/20 | | Run/Research on GWASlab | Run/Research on MungeSumStats | 
+| Rawgr | efw |
