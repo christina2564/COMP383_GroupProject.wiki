@@ -1,7 +1,9 @@
 # Group 3 Harmonize GWAS Summary Statistics for S-Predixcan
 
 ## Overview
-### Genome-wide association studies (GWAS) are widely used to identify genetic variants associated with complex traits and diseases by testing many single nucleotide polymorphisms (SNPs) across the genome for a statistical association with a phenotype. These studies can produce large sets of GWAS summary statistics that describe the estimated effect of each SNP on a trait. However, many SNPs can occur in non-coding regions, making it difficult to interpret how they influence biological mechanisms. PrediXcan offers a solution to this problem, as it integrates GWAS results with transcriptome datasets to predict genetically regulated gene expression and test whether this predicted gene expression is associated with a certain disease or trait. This transcriptome-wide association helps bridge the gap between genetic variation and gene function, which can help improve the interpretation of GWAS findings. 
+
+### 
+Genome-wide association studies (GWAS) are widely used to identify genetic variants associated with complex traits and diseases by testing many single nucleotide polymorphisms (SNPs) across the genome for a statistical association with a phenotype. These studies can produce large sets of GWAS summary statistics that describe the estimated effect of each SNP on a trait. However, many SNPs can occur in non-coding regions, making it difficult to interpret how they influence biological mechanisms. PrediXcan offers a solution to this problem, as it integrates GWAS results with transcriptome datasets to predict genetically regulated gene expression and test whether this predicted gene expression is associated with a certain disease or trait. This transcriptome-wide association helps bridge the gap between genetic variation and gene function, which can help improve the interpretation of GWAS findings. 
 
 GWAS datasets have specific standardized core information they must all contain. The mandatory information includes chromosome, base-pair position, p-value, risk allele, other allele, risk allele frequency, odds ratio, and standard error. There are also other additional fields that are often encouraged to include such as sample size, variant ID, and case vs. control size. According to et al , various studies however may omit some fields, label columns differently, and even encode alleles differently. Small inconsistencies in how variants are reported can lead to completely incorrect biological conclusions, so it is very important to harmonize GWAS data to make sure genetic variants from different datasets are consistent and comparable before analysis. Inconsistency issues in how the data is formatted especially comes up in older GWAS studies that often do not follow modern standards, which can create problems like missing allele frequencies, inconsistent SNP naming, and incomplete metadata.
 
@@ -11,10 +13,10 @@ This pipeline provides steps and guidance for users, including information on ha
 
 
 ## Context
-###Currently, Dr. Wheeler's lab uses a clunky script to harmonize data in a way that takes up time and storage, and is not the most effective. They have also not tried out many of the harmonization tools that exist, which may be more efficient than their current methods.
+### Currently, Dr. Wheeler's lab uses a clunky script to harmonize data in a way that takes up time and storage, and is not the most effective. They have also not tried out many of the harmonization tools that exist, which may be more efficient than their current methods.
 
 
-##Goals
+## Goals
 ###
 
 
