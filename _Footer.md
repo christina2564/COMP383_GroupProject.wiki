@@ -68,5 +68,15 @@ Currently, Dr. Wheeler's lab uses a clunky script to harmonize data in a way tha
 | --- | --- | --- | --- | --- | --- |
 | 1 | Friday Mar. 13 | | Write 3rd paragraph for overview in design doc | Write 2nd paragraph for overview in design doc | Write 1st paragraph for overview in design doc|
 | 2 | Wednesday 3/18 | Design Doc due @ 2:30 pm Initial Presentation | Finish Presentation Work on dataset portion of design doc | Finish Presentation/ putting design doc onto Repo Make flowchart | Finish Presentation Work on workflow portion of design doc |
-|2 | Friday 3/20 | | Run/Research on GWASlab | Run/Research on MungeSumStats | 
-| Rawgr | efw |
+|2 | Friday 3/20 | | Run/Research on GWASlab | Run/Research on MungeSumStats | Run/ Research on GWASInspector |
+| 3 | Wed 3/25 | | Run PrediXcan for GWASlab | Run PrediXcan for MungeSumStats | Run PrediXcan for GWASInspector|
+| 3 | Fri 3/27 | Repo Check #1 due @ 4pm | Compare results and work on presentation | Compare results and work on presentation | Compare results and work on presentation|
+| 4 | Wed 4/1 | 5-min Progress Presentation | Presentation | Presentation | Presentation |
+| 4 |Fri 4/3 | | Easter Break | Easter Break | Easter Break |
+|5 | Wed 4/8 | | Find Summary Stats from GWAS | Find Summary Stats from Pan-UK | Find Summary Stats from other pubs |
+|5 | Fri 4/10 | Repo Check #2 due @ 4pm | Run PrediXcan on our data and work on Presentation | Run PrediXcan on our data and work on Presentation | Run PrediXcan on our data and work on Presentation|
+| 6 | Wed 4/15 | 5-min Progress Presentation |  Presentation and work App note | Presentation and work App note | Presentation and work App note |
+| 6 | Fri 4/17| App Note Rough Draft due @ 10 pm | Work on App note and compare results | Work on App note and compare results | Work on App note and compare results |
+| 7 | Wed 4/22 | Repo Check #3 due @ 4pm | Start final Pipeline and work on final presentation | Start final Pipeline and work on final presentation | Start final Pipeline and work on final presentation |
+| 7 | Fri 4/24 | Final Presentation | Final Presentation | Final Presentation | Final Presentation |
+| Finals Week | 5/1 | Final Project code due @ 4 pm Final Application Note due @ 4 pm | Final Snakefile and Application Note | Final Snakefile and Application Note | Final Snakefile and Application Note |
