@@ -31,6 +31,8 @@ Currently, Dr. Wheeler's lab uses a clunky script to harmonize data in a way tha
 
 ## Proposed Solution
 ### 
+<img width="227" height="250" alt="image" src="https://github.com/user-attachments/assets/abec776d-285d-41a1-8f3c-d9e39c199789" />
+
 1. Obtain GWAS summary statistics from the class server to use as an initial test dataset.
 2. Process the summary statistics using four different harmonization tools:
 > * MungeSumstats
