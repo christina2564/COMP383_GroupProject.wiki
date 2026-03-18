@@ -30,8 +30,21 @@ Currently, Dr. Wheeler's lab uses a clunky script to harmonize data in a way tha
 
 
 ## Proposed Solution
-### 
+### Dataset
 <img width="227" height="250" alt="image" src="https://github.com/user-attachments/assets/abec776d-285d-41a1-8f3c-d9e39c199789" />
+
+The dataset contains GWAS summary statistics used to identify genetic variants associated with a specific trait. The input features describes location, allele information, and statistical significance. The output provides the best harmonization results used for S-PrediXcan.
+
+chromosome - which chromosome the SNP is located
+base-pair position - exact location of the SNP within the chromosome
+p-value - statistical significance of SNP and the trait. Lower p-value means stronger evidence
+risk allele - allele associated with increase or decrease with trait
+other allele - allele at the SNP used as a reference
+risk allele frequency - number of individuals within the population carrying the allele
+odds ratio - strength o the SNPs effect on trait
+standard error - uncertainty of the effect
+
+### Workflow
 
 1. Obtain GWAS summary statistics from the class server to use as an initial test dataset.
 2. Process the summary statistics using four different harmonization tools:
@@ -52,8 +65,6 @@ Currently, Dr. Wheeler's lab uses a clunky script to harmonize data in a way tha
 10. Takes GWAS summary statistics as input
 11. Harmonizes data using selected tool
 12. Outputs files formatted for use with PrediXcan
-
-### Workflow
 
 
 <img width="732" height="415" alt="image" src="https://github.com/user-attachments/assets/177a5787-54f5-4eab-875a-e9c205b8a14e" />
